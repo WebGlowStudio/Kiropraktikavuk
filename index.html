@@ -712,18 +712,6 @@
       text-decoration: none;
       color: inherit;
     }
-    .ig-float-label {
-      background: var(--forest);
-      color: var(--brass-soft);
-      border: 1px solid color-mix(in srgb, var(--brass) 40%, var(--forest));
-      padding: 7px 12px;
-      border-radius: 999px;
-      font-size: .76rem;
-      font-weight: 500;
-      letter-spacing: .02em;
-      white-space: nowrap;
-      box-shadow: 0 10px 24px rgba(30, 38, 33, .2);
-    }
     .float-call:hover,
     .ig-float:hover .ig-float-btn,
     .float-call:focus-visible,
@@ -748,8 +736,7 @@
     .reveal.is-in { opacity: 1; transform: none; }
 
     @media (max-width: 720px) {
-      .float-call, .ig-float-btn { width: 50px; height: 50px; }
-      .ig-float-label { font-size: .72rem; padding: 6px 10px; }
+      .ig-float-btn { width: 50px; height: 50px; }
       .chips { padding-right: 4.75rem; }
       .hero { padding-bottom: 2.2rem; }
     }
@@ -1093,7 +1080,6 @@
       </svg>
     </a>
     <a class="ig-float" href="https://ig.me/m/kiroprakticar_vuk" aria-label="Pišite nam u DM na Instagramu">
-      <span class="ig-float-label">Pišite nam</span>
       <span class="ig-float-btn" aria-hidden="true">
         <svg viewBox="0 0 24 24" focusable="false">
           <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/>
